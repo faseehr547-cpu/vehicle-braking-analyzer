@@ -30,32 +30,64 @@ G = 9.81
 # ------------------------------------------------------------
 st.markdown("""
 <style>
-    .stApp { background: #f5f7fb; }
-    [data-testid="stHeader"] { background: rgba(0,0,0,0); }
+    .stApp {
+        background-color: #f5f7fb;
+        color: #172b3a;
+    }
+
+    .stApp p,
+    .stApp li,
+    .stApp label,
+    .stApp span,
+    .stApp div {
+        color: #172b3a;
+    }
+
+    .stApp h1,
+    .stApp h2,
+    .stApp h3,
+    .stApp h4 {
+        color: #12344d !important;
+    }
+
+    [data-testid="stSidebar"] {
+        background-color: #eaf0f6;
+    }
+
+    [data-testid="stMetric"] {
+        background-color: white;
+        border: 1px solid #dce4ed;
+        padding: 15px;
+        border-radius: 12px;
+    }
+
     .hero {
-        padding: 2.1rem 2rem;
+        padding: 2rem;
         border-radius: 18px;
-        background: linear-gradient(115deg, #10243a 0%, #174d70 58%, #287b91 100%);
-        color: white;
-        margin-bottom: 1rem;
+        background: linear-gradient(
+            115deg, #10243a, #174d70, #287b91
+        );
+        color: white !important;
     }
-    .hero h1 { color: white; font-size: clamp(2rem, 4vw, 3.2rem); margin-bottom: .5rem; }
-    .hero p { color: #e5eef5; font-size: 1.05rem; margin-bottom: .25rem; }
+
+    .hero h1,
+    .hero p {
+        color: white !important;
+    }
+
     .section-card {
-        background: white; padding: 1.15rem 1.25rem; border-radius: 14px;
-        border: 1px solid #e5eaf0; margin-bottom: .7rem;
+        background-color: white;
+        padding: 1.2rem;
+        border-radius: 14px;
+        border: 1px solid #dce4ed;
     }
-    .small-muted { color: #64748b; font-size: .9rem; }
-    .metric-note { color: #64748b; font-size: .82rem; }
-    div[data-testid="stMetric"] {
-        background: white; border: 1px solid #e5eaf0; padding: 1rem;
-        border-radius: 13px;
+
+    .section-card h3,
+    .section-card p {
+        color: #172b3a !important;
     }
-    section[data-testid="stSidebar"] { background: #edf2f7; }
-    .footer { color: #64748b; font-size: .82rem; text-align: center; padding: 1.2rem 0; }
 </style>
 """, unsafe_allow_html=True)
-
 # ------------------------------------------------------------
 # HELPERS
 # ------------------------------------------------------------
